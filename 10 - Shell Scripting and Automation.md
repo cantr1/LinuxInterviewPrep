@@ -33,12 +33,4 @@ Shell scripting is where Linux fluency becomes leverage. Interviewers often care
 - Writes scripts that can be rerun safely.
 - Explains tradeoffs instead of turning every problem into Bash.
 
-## Practice Challenges
-
-- Write a script that archives old log files.
-- Write a script that checks whether a service is running.
-- Write a script that creates users from a CSV file.
-- Explain why `for file in $(ls)` is fragile.
-
-## Notes
 

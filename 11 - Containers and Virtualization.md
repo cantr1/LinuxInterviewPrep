@@ -38,3 +38,32 @@ Even traditional Linux roles increasingly touch containers, virtual machines, an
 
 ## Notes
 
+#### Run a Webserver
+`podman run -d --name mywebserver -p 8080:80 nginx:latest`
+
+Then verify:
+`podman ps`
+
+and even further:
+`curl http://localhost:8080`
+
+---
+#### Diagnose a Container
+Check status, then inspect.
+
+```
+docker ps -a
+docker inspect my-container
+```
+
+Then check the logs.
+
+`docker logs --tail 50 my-container`
+
+This, in my experience, has been enough to usually diagnose the issue.
+
+#### Mount Host Directory
+`docker run -v /host/path:/app/data nginx`
+
+#### Container / VM Isolation
+Containers share the hosts kernel, whereas VMs have their own isolated kernel within the machine. In essence, a container is borrowing resources from the host whereas a VM has its own allocated resources.

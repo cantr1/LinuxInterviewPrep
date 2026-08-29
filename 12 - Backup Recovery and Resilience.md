@@ -39,3 +39,28 @@ A mature Linux engineer thinks about reversibility. Backups, recovery steps, and
 
 ## Notes
 
+#### Create a Backup
+Tar is your friend here:
+`tar -czvf my_etc_backup$(date +%F) /etc`
+
+---
+#### Restore a Deleted File
+The key instinct here is to first restore to a temp location, verify all looks as it should, then copy the file & restart services.
+
+```
+mkdir /tmp/backup_tmp
+tar -xzvf etc_backup -C /tmp/backup_tmp
+sudo diff /tmp/etc_backup/config /etc/config
+```
+
+then if all looks well copy over
+
+---
+#### Rsync to a Mirror
+```
+rsync -av --delete /source /destination/
+```
+
+---
+#### Snapshots as Backup Strategy
+Snapshots are not always a backup strategy because they often depend on the same storage system as the original data. If the disk, volume, filesystem, storage account, or provider is lost or corrupted, the snapshot may be lost too. Snapshots can also preserve bad states, such as deleted files, corrupted data, or encrypted ransomware data. A backup strategy should include restore testing, retention, separation from the source system, and protection against accidental or malicious deletion.

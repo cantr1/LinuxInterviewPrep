@@ -4,18 +4,18 @@ Build practical Linux fluency for technical and non-technical interviews. The ta
 
 ## Pillars
 
-- [[01 - Linux Fundamentals]]
-- [[02 - Filesystems and Storage]]
-- [[03 - Users Groups and Permissions]]
-- [[04 - Processes Services and systemd]]
-- [[05 - Networking]]
-- [[06 - Firewalls and Remote Access]]
-- [[07 - Security and Hardening]]
-- [[08 - Logs Monitoring and Troubleshooting]]
-- [[09 - Package Management and Software]]
-- [[10 - Shell Scripting and Automation]]
-- [[11 - Containers and Virtualization]]
-- [[12 - Backup Recovery and Resilience]]
+- [01 - Linux Fundamentals]
+- [02 - Filesystems and Storage]
+- [03 - Users Groups and Permissions]
+- [04 - Processes Services and systemd]
+- [05 - Networking]
+- [06 - Firewalls and Remote Access]
+- [07 - Security and Hardening]
+- [08 - Logs Monitoring and Troubleshooting]
+- [09 - Package Management and Software]
+- [10 - Shell Scripting and Automation]
+- [11 - Containers and Virtualization]
+- [12 - Backup Recovery and Resilience]
 
 ## Study Loop
 

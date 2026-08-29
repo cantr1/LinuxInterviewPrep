@@ -37,3 +37,31 @@ Package management affects patching, security, service reliability, dependency t
 
 ## Notes
 
+#### Determine Curl Package Install
+To find which package owns a file on a RHEL system:
+`rpm -qf /usr/bin/curl`
+
+---
+#### Install / Remove a Package
+To install a package on RHEL:
+`sudo dnf install httpd`
+
+To uninstall:
+`sudo dnf remove httpd`
+
+Then to remove dependencies:
+`sudo dnf autoremove`
+
+---
+#### Inspect Package Update History
+Pretty simple to do:
+`sudo dnf history`
+
+You can also view package specific history with:
+`rpm -q --changelog curl`
+
+---
+#### Operations Risk Building From Source
+Building directly from source can create operations risk because it bypasses normal package management. This can make updates, rollbacks, vulnerability tracking, dependency management, and clean removal harder. It may also introduce unvetted code or build steps into production systems.
+
+The key here is that it is the loss of lifecycle control.
